@@ -1,0 +1,186 @@
+body{
+font-family:Arial;
+margin:0;
+background:#fff5e6;
+}
+/* Top Navigation */
+
+.topbar{
+width:100%;
+background:#ffcc66;
+padding:10px;
+margin-bottom:20px;
+}
+
+.back-btn{
+background:#ff6600;
+color:white;
+padding:8px 14px;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+}
+
+.back-btn:hover{
+background:#ff8533;
+}
+
+.menu{
+background:#ffd580;
+padding:15px;
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.menu a{
+background:#ff914d;
+color:white;
+padding:8px 15px;
+border-radius:5px;
+text-decoration:none;
+}
+
+.menu a:hover{
+background:#ffb347;
+text-align:center;
+}
+
+/* Main Content */
+
+.content{
+    margin-left:230px;
+    padding:25px;
+}
+
+.header{
+background:#ffcc66;
+padding:15px;
+font-size:22px;
+border-radius:5px;
+margin-bottom:15px;
+text-align:center;
+}
+
+/* Cards */
+
+.card{
+display:inline-block;
+width:200px;
+padding:20px;
+margin:50px;
+background:white;
+border-radius:10px;
+box-shadow:0 0 8px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+/* Forms */
+
+form{
+background:white;
+padding:25px;
+border-radius:10px;
+width:450px;
+box-shadow:0 0 8px gray;
+}
+
+label{
+font-weight:bold;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:8px 0 15px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+background:#ff6600;
+color:white;
+padding:10px;
+border:none;
+width:100%;
+border-radius:5px;
+font-size:16px;
+}
+
+button:hover{
+background:#ff8533;
+}
+
+.page-title{
+    text-align:center;
+    background:#f4b942;
+    padding:8px;
+    border-radius:5px;
+    width:80%;
+    margin:0 auto 20px auto;
+    font-size:22px;
+    font-weight:bold;
+}
+/* Table */
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+}
+
+th,td{
+padding:10px;
+border:1px solid #ddd;
+text-align:center;
+}
+
+th{
+background:#ffcc66;
+}
+body{
+    width:100%;
+    background:#e6d9c8;
+    font-family:Arial;
+}
+
+/* center container */
+.content{
+    width:600px;
+    margin:60px auto;   /* centers horizontally */
+    background:#f2f2f2;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* header */
+.header{
+    text-align:center;
+    background:#f4b942;
+    padding:12px;
+    margin-bottom:20px;
+    font-size:20px;
+    font-weight:bold;
+    border-radius:5px;
+}
+
+/* inputs */
+.content input,
+.content select{
+    width:100%;
+    padding:8px;
+    margin-bottom:15px;
+}
+
+/* button */
+.content button{
+    width:100%;
+    padding:15px;
+    background:#ff6a00;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
